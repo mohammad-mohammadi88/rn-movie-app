@@ -1,37 +1,39 @@
 {
   "expo": {
-    "name": "application",
+    "name": "rn-movie-app",
     "slug": "application",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "application",
+    "icon": "./src/assets/images/logo.png",
+    "scheme": "rn-movie",
     "userInterfaceStyle": "automatic",
+    "resizeMode": "cover",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./src/assets/images/logo.png",
+        "backgroundColor": "#00ffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.application"
     },
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./src/assets/images/logo.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "image": "./src/assets/images/bg.png",
+          "imageWidth": 100,
+          "resizeMode": "cover",
+          "backgroundColor": "#00ffff"
         }
       ]
     ],

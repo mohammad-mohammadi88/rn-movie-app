@@ -1,0 +1,26 @@
+import type { FC, ReactNode } from "react";
+import { Image, ScrollView, View } from "react-native";
+
+import { icons, images } from "@/constants";
+
+interface Props {
+    children: ReactNode;
+}
+const MoviesWrapper: FC<Props> = ({ children }) => (
+    <View className="flex-1 bg-primary">
+        <Image source={images.bg} className="w-full absolute z-0 top-0" />
+        <ScrollView
+            className="flex-1 px-5"
+            showsVerticalScrollIndicator={false}
+            contentContainerClassName="min-h-full pb-2.5"
+        >
+            <Image
+                source={icons.logo}
+                className="mt-20 w-12 h-10 mb-5 mx-auto"
+            />
+            {children}
+        </ScrollView>
+    </View>
+);
+
+export default MoviesWrapper;
